@@ -19,3 +19,4 @@ This project demonstrates how to read an image and convert it into a numerical a
 ## 🛠 Libraries Used
 -NumPy
 -Matplotlib
+-streamlit
